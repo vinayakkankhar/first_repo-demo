@@ -1,4 +1,4 @@
 # first_repo-demo
 this is my first repository
 <br>
-Author : Vinayak Kankhar 
+Author : Vinayak Kankhar (student)
